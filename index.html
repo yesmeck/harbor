@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor: a native Docker app for macOS and Linux</title>
+  <meta name="description" content="A fast, native app for your Docker containers, images, volumes and networks. For macOS and Linux.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1117" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Harbor">
+  <meta property="og:description" content="A fast, native app for your Docker containers, images, volumes and networks. For macOS and Linux.">
+  <meta property="og:image" content="icon.png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><img src="icon.svg" alt="" width="28" height="28"> Harbor</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#docker">Connecting</a>
+      <a href="https://github.com/yesmeck/harbor">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-icon" src="icon.svg" alt="Harbor icon" width="144" height="144">
+      <h1>Harbor</h1>
+      <p class="lede">A fast, native app for your Docker containers, images, volumes and networks. For macOS and Linux.</p>
+      <div class="cta">
+        <a class="button primary" href="https://github.com/yesmeck/harbor/releases/latest">Download the latest release</a>
+        <a class="button" href="#download">Which file do I need?</a>
+      </div>
+      <p class="sub">Harbor shows everything your Docker engine is running in one window and lets you start, stop,
+        inspect and clean up without remembering a single <code>docker</code> flag. It works with the Docker you
+        already have: Docker Desktop, OrbStack, Colima, Rancher Desktop, or Docker Engine on Linux.</p>
+    </section>
+
+    <section id="features" class="section">
+      <h2>Features</h2>
+      <div class="grid">
+        <article class="card wide">
+          <span class="glyph"><svg viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+          <h3>Containers</h3>
+          <p>Every container at a glance, with Compose projects grouped together so you can start, stop, restart or
+            remove a whole stack at once. A green tile means running. Published ports show as links that open in your
+            browser. Hover a row to start, stop, restart or delete it, and click it for details:</p>
+          <ul>
+            <li><strong>Info</strong>: the command, ports, networks, mounts, environment variables and labels, all copyable.</li>
+            <li><strong>Logs</strong>: the container's output, following new lines as they arrive.</li>
+            <li><strong>Stats</strong>: live CPU and memory graphs, network and disk I/O, and process count.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="glyph"><svg viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span>
+          <h3>Images</h3>
+          <p>See which images are in use and which are just taking up space, with their sizes. Pull a new image, run a
+            container from one (with a name and port mappings), delete images, or prune untagged leftovers in one click.</p>
+        </article>
+        <article class="card">
+          <span class="glyph"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+          <h3>Volumes</h3>
+          <p>Every volume with its size and the containers that use it. Create volumes, delete unused ones, and copy a
+            volume's location on disk.</p>
+        </article>
+        <article class="card">
+          <span class="glyph"><svg viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></span>
+          <h3>Networks</h3>
+          <p>Drivers, subnets and connected containers. Create and remove your own networks.</p>
+        </article>
+        <article class="card">
+          <span class="glyph"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+          <h3>Activity</h3>
+          <p>How much CPU and memory your running containers use right now, and how your disk space splits between
+            images, containers, volumes and build cache.</p>
+        </article>
+      </div>
+      <p class="note">Harbor follows your system's light or dark appearance and searches every list as you type.</p>
+    </section>
+
+    <section id="download" class="section">
+      <h2>Download</h2>
+      <p>Get the latest version from the <a href="https://github.com/yesmeck/harbor/releases/latest">Releases page</a>.
+        Every push to <code>main</code> publishes a new release; pick the file for your system.</p>
+      <div class="downloads">
+        <div class="dl">
+          <h3>macOS</h3>
+          <p class="req">macOS 14 or later, Apple silicon and Intel</p>
+          <p class="file"><code>Harbor-&lt;version&gt;-macos-universal.zip</code></p>
+          <p>Unzip and drag <strong>Harbor</strong> to Applications.</p>
+        </div>
+        <div class="dl">
+          <h3>Linux AppImage</h3>
+          <p class="req">Any distribution, x86_64</p>
+          <p class="file"><code>Harbor-&lt;version&gt;-x86_64.AppImage</code></p>
+          <p><code>chmod +x</code> it and run it.</p>
+        </div>
+        <div class="dl">
+          <h3>Debian, Ubuntu</h3>
+          <p class="req">amd64</p>
+          <p class="file"><code>harbor_&lt;version&gt;_amd64.deb</code></p>
+          <pre><code>sudo apt install ./harbor_&lt;version&gt;_amd64.deb</code></pre>
+        </div>
+        <div class="dl">
+          <h3>Linux, portable</h3>
+          <p class="req">x86_64</p>
+          <p class="file"><code>Harbor-&lt;version&gt;-linux-x86_64.tar.gz</code></p>
+          <p>Extract anywhere and run <code>Harbor/Harbor</code>.</p>
+        </div>
+      </div>
+      <p class="note">Linux needs GTK 4.14 or newer (Ubuntu 24.04, Fedora 40, Debian 13, Arch and newer).</p>
+
+      <div class="callout">
+        <h3>macOS: "Harbor can't be opened"</h3>
+        <p>Harbor's macOS builds are not notarized by Apple yet, so the first launch is blocked by Gatekeeper.
+          Right-click Harbor in Applications, choose <strong>Open</strong>, then <strong>Open</strong> again. Or run once:</p>
+        <pre><code>xattr -dr com.apple.quarantine /Applications/Harbor.app</code></pre>
+      </div>
+    </section>
+
+    <section id="updates" class="section">
+      <h2>Updates</h2>
+      <p>Harbor keeps itself up to date. It checks for a new version when it starts and every few hours after.</p>
+      <ul>
+        <li><strong>Small updates</strong> download in the background. When one is ready, a <strong>Restart to
+          update</strong> button appears at the bottom of the sidebar. Click it, or keep working: the update is used
+          the next time you open Harbor.</li>
+        <li><strong>Bigger updates</strong> show a window with what's new and let you install now, when you quit, or
+          skip that version.</li>
+      </ul>
+      <p>Every update is signed, and Harbor refuses anything that isn't. Small updates work with every download.
+        Bigger updates install themselves in the macOS app and the Linux tar.gz version. With the <code>.deb</code> or
+        the AppImage, Harbor tells you a new version is out and links to it.</p>
+    </section>
+
+    <section id="docker" class="section">
+      <h2>Connecting to Docker</h2>
+      <p>Harbor finds your Docker engine on its own. If <code>DOCKER_HOST</code> is set to a <code>unix://</code>
+        socket, it uses that. Otherwise it looks for, in order:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>You use</th><th>Harbor connects to</th></tr></thead>
+          <tbody>
+            <tr><td>OrbStack</td><td><code>~/.orbstack/run/docker.sock</code></td></tr>
+            <tr><td>Docker Desktop</td><td><code>~/.docker/run/docker.sock</code></td></tr>
+            <tr><td>Colima</td><td><code>~/.colima/default/docker.sock</code></td></tr>
+            <tr><td>Rancher Desktop</td><td><code>~/.rd/docker.sock</code></td></tr>
+            <tr><td>Rootless Docker</td><td><code>$XDG_RUNTIME_DIR/docker.sock</code></td></tr>
+            <tr><td>Docker Engine</td><td><code>/var/run/docker.sock</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Remote Docker hosts (<code>DOCKER_HOST=tcp://…</code> or <code>ssh://…</code>) aren't supported
+        yet. Harbor talks to a local socket.</p>
+    </section>
+
+    <section id="privacy" class="section">
+      <h2>Privacy</h2>
+      <p>Harbor talks only to your local Docker socket, plus GitHub to check for updates. It collects nothing and
+        sends nothing anywhere else.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="icon.svg" alt="" width="20" height="20">
+    <span>Harbor</span>
+    <a href="https://github.com/yesmeck/harbor">Source on GitHub</a>
+    <a href="https://github.com/yesmeck/harbor/blob/main/DEVELOPMENT.md">Building from source</a>
+  </footer>
+</body>
+</html>
