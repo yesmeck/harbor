@@ -86,6 +86,17 @@
       <h2>Download</h2>
       <p>Get the latest version from the <a href="https://github.com/yesmeck/harbor/releases/latest">Releases page</a>.
         Every push to <code>main</code> publishes a new release; pick the file for your system.</p>
+      <div class="callout" id="linux-install">
+        <h3>Install on Linux (recommended)</h3>
+        <p>Linux x86_64 · Python 3.9+ · No sudo required. Close Harbor before installing.</p>
+        <pre><code id="install-command">curl -fsSL https://yesmeck.github.io/harbor/install.sh | sh</code></pre>
+        <button class="button" id="copy-install" type="button">Copy command</button>
+        <a href="install.sh">Inspect the installer</a>
+        <p>Downloads the latest official release and checks its SHA-256 before extraction.
+          Installs to <code>~/.local/opt/harbor</code>, adds <code>~/.local/bin/harbor</code>
+          and an applications menu entry. This writable installation supports automatic updates.</p>
+        <p>Prefer a package? AppImage and Debian downloads are also available below.</p>
+      </div>
       <div class="downloads">
         <div class="dl">
           <h3>macOS</h3>
@@ -170,5 +181,18 @@
     <span>Harbor</span>
     <a href="https://github.com/yesmeck/harbor/releases">All releases</a>
   </footer>
+<script>
+  document.getElementById("copy-install").addEventListener("click", async function () {
+    try {
+      await navigator.clipboard.writeText(document.getElementById("install-command").textContent);
+      this.textContent = "Copied!";
+    } catch (_) { this.textContent = "Select and copy the command above"; }
+  });
+  if (/Linux/.test(navigator.platform) && !/Android/.test(navigator.userAgent)) {
+    const primary = document.querySelector(".cta .primary");
+    primary.href = "#linux-install";
+    primary.textContent = "Install on Linux";
+  }
+</script>
 </body>
 </html>
